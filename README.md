@@ -35,31 +35,33 @@ Web開発を中心に学習しながら、実際に使えるWebサービスの�
   <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel" />
 </p>
 
-🚀 制作物・プロジェクト
+## 🚀 制作物・プロジェクト
 
-FridgeNote
+### 🥬 FridgeNote (現在開発中です!)
+AIを活用した食材管理・レシピ提案Webサービス。
 
-AIを活用した食材管理・レシピ提案サービス。
+- 食材の在庫・賞味期限管理
+- AIによるレシピ提案
+- React / TypeScriptを使用した開発
 
-食材の在庫・賞味期限管理
+### 👤 User Management App
+ユーザー情報を管理するWebアプリケーション。
 
-AIによるレシピ提案
+- ユーザー情報の取得・登録・更新・削除
+- API連携とデータ管理
+- React / TypeScriptを使用した開発
 
-日常生活で使いやすいサービスを目指して開発
+[GitHubリポジトリを見る](https://github.com/yuito-code/user-management-app)
 
-Testing Practice
-
+### 🧪 Testing Practice
 Reactを使用したテスト学習プロジェクト。
 
-Vitestによるテスト
+- Vitestによるユニットテスト
+- React Testing Libraryによるコンポーネントテスト
+- MSWによるAPIモック
+- GitHub ActionsによるCI環境の構築
 
-React Testing Libraryによるコンポーネントテスト
-
-MSWによるAPIモック
-
-GitHub ActionsによるCI環境の構築
-
-GitHubリポジトリを見る
+[GitHubリポジトリを見る](https://github.com/yuito-code/testing-practice)
 
 📚 現在学習中
 
