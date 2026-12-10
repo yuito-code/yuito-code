@@ -18,23 +18,20 @@ Web開発を中心に学習しながら、実際に使えるWebサービスの�
 
 🎯 使いやすく、信頼性の高いWebサービスを開発できるエンジニアを目指しています
 
-🛠 技術スタック
+## 🛠 技術スタック
 
-Frontend
-
-<p>
+### Frontend
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite" />
 </p>
 
-Backend & Database
-
-<p>
+### Backend & Database
+<p align="left">
   <img src="https://skillicons.dev/icons?i=php,laravel,supabase,mysql" />
 </p>
 
-Tools
-
-<p>
+### Tools
+<p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel" />
 </p>
 
