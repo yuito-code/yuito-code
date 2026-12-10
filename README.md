@@ -7,7 +7,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=600&size=20&duration=3000&pause=1000&color=4B8FCB&center=true&vCenter=true&width=600&lines=アイデアを、価値あるサービスへ。;Always+Learning.+Always+Building."
+    src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=600&size=20&duration=3000&pause=1000&color=4B8FCB&center=true&vCenter=true&width=600&lines=%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2%E3%82%92%E3%80%81%E4%BE%A1%E5%80%A4%E3%81%82%E3%82%8B%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%80%82;Always%20Learning.%20Always%20Building."
     alt="Typing SVG"
   />
 </p>
