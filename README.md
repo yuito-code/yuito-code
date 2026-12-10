@@ -1,23 +1,29 @@
-こんにちは、Yuitoです！ 👋
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:4B8FCB,50:6FADE0,100:A8D0F0&height=200&section=header&text=Always%20Learning.%20Always%20Building.&fontSize=29&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=学び続け、創り続ける。&descAlignY=60&descSize=16&descColor=FFFFFF"
+    width="100%"
+  />
+</p>
 
-Web Developer | Web開発を学習・実践中
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=600&size=20&duration=3000&pause=1000&color=4B8FCB&center=true&vCenter=true&width=600&lines=アイデアを、価値あるサービスへ。;Always+Learning.+Always+Building."
+    alt="Typing SVG"
+  />
+</p>
 
-Web開発を中心に学習しながら、実際に使えるWebサービスの開発に取り組んでいます。
+## 💁🏻‍♂️自己紹介
 
-技術を学ぶだけでなく、設計・実装・テスト・デプロイまで、一連の開発プロセスを理解することを大切にしています。
+Web開発を中心に学習・実践しています。
 
-👨‍💻 自己紹介
+ただ動くものを作るだけでなく、設計・実装・テスト・デプロイまで、開発の一連のプロセスを理解することを大切にしています。
 
-🌱 Web開発を中心に学習中
+新しい技術を積極的に学びながら、使いやすく信頼性の高いWebサービスの開発を目指しています。
 
-💻 React / TypeScriptを使用したWeb開発
-
-🚀 フロントエンド開発やAIを活用したサービスに興味があります
-
-🧪 ソフトウェアテストやCI/CDについて学習中
-
-🎯 使いやすく、信頼性の高いWebサービスを開発できるエンジニアを目指しています
-
+- 💻 React / TypeScriptを中心としたWeb開発
+- 🚀 フロントエンド・AIを活用したサービスに関心
+- 🧪 テスト・品質管理を意識した開発
+- 🌱 継続的な学習と技術の向上
 ## 🛠 技術スタック
 
 ### Frontend
@@ -65,21 +71,28 @@ Reactを使用したテスト学習プロジェクト。
 
 📚 現在学習中
 
-React / TypeScript
+- React / TypeScript
+- PHP / Laravel
+- ソフトウェアテスト
+- CI / CD
+- Webアプリケーション設計
 
-PHP / Laravel
+---
 
-ソフトウェアテスト
-
-CI / CD
-
-Webアプリケーション設計
-
-📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=yuito-code&show_icons=true&hide_border=true&theme=default" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuito-code&layout=compact&hide_border=true&theme=default" height="160" />
+<p align="center">
+  <br /><br />
+  <strong>Keep Learning. Keep Creating.</strong>
+  <br /><br />
+  これからも学び、挑戦し、価値を創り続ける。
+  <br /><br />
+  <strong>YUITO | WEB DEVELOPER</strong>
+  <br />
+  <sub>THANK YOU FOR VISITING MY PROFILE.</sub>
 </p>
 
-⭐ プロフィールをご覧いただきありがとうございます！
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:A8D0F0,50:6FADE0,100:4B8FCB&height=110&section=footer"
+    width="100%"
+  />
+</p>
