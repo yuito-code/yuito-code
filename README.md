@@ -38,7 +38,7 @@ Web開発を中心に学習・実践しています。
 
 ### Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,notion,figma,postman,wordpress" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,notion,figma,postman,wordpress,figma" />
   <img src="https://cdn.simpleicons.org/githubcopilot/000000" width="48" height="48" />
   <img src="./image.png" width="48" height="48" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
