@@ -33,12 +33,12 @@ Web開発を中心に学習・実践しています。
 
 ### Backend & Database
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,supabase,mysql" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,supabase,mysql,postgresql" />
 </p>
 
 ### Tools & Services
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,notion,figma,postman,wordpress,figma,jest" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,notion,figma,postman,wordpress,figma,jest," />
   <img src="https://cdn.simpleicons.org/githubcopilot/000000" width="48" height="48" />
   <img src="./image.png" width="48" height="48" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
