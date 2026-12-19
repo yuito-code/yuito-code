@@ -59,6 +59,8 @@ Web開発を中心に学習・実践しています。
 
 [🔗 デモを見る](https://user-management-app-dpvh.vercel.app) ｜ [GitHubリポジトリを見る](https://github.com/yuito-code/user-management-app)
 
+<br />
+
 ### 🧪 Testing Practice
 テストとCI/CDを学ぶためのReactプロジェクト。
 
@@ -69,6 +71,8 @@ Web開発を中心に学習・実践しています。
 **使用技術：** React / TypeScript / Vitest / React Testing Library / MSW / GitHub Actions
 
 [🔗 デモを見る](https://testing-practice.vercel.app/) ｜ [GitHubリポジトリを見る](https://github.com/yuito-code/testing-practice)
+
+<br />
 
 ### 💬 Microposts
 短い文章を投稿し、ほかのユーザーをフォローできるSNS風のWebアプリ（プログラミングスクールの課題として制作）。
@@ -81,6 +85,8 @@ Web開発を中心に学習・実践しています。
 
 [GitHubリポジトリを見る](https://github.com/yuito-code/microposts-2)
 
+<br />
+
 ### 🗄️ Express + PostgreSQL User API
 ユーザー情報を管理するREST API。
 
@@ -92,6 +98,8 @@ Web開発を中心に学習・実践しています。
 
 [GitHubリポジトリを見る](https://github.com/yuito-code/express-pg-user-api)
 
+<br />
+
 ### 🥬 FridgeNote（開発中）
 食材の在庫と賞味期限を管理するWebサービス。
 
@@ -100,10 +108,23 @@ Web開発を中心に学習・実践しています。
 
 **使用技術：** React / TypeScript / Supabase
 
+<br />
+
 ### 🎮 その他の作品
-- [すねるToDo](https://yuito-code.github.io/suneru-todo/)：放っておくとタスクがすねて家出するToDoアプリ
-- [ゴールラッシュ・スタジアム](https://yuito-code.github.io/goal-rush-stadium/)：ブラウザで遊べる5人制サッカーゲーム
-- [ピリッと！めんたいスティック](https://yuito-code.github.io/mentai-stick/)：お菓子を題材にしたキャッチゲーム
+
+**すねるToDo**：放っておくとタスクがすねて家出するToDoアプリ
+
+[🔗 デモを見る](https://yuito-code.github.io/suneru-todo/) ｜ [GitHubリポジトリを見る](https://github.com/yuito-code/suneru-todo)
+
+**ゴールラッシュ・スタジアム**：ブラウザで遊べる5人制サッカーゲーム
+
+[🔗 デモを見る](https://yuito-code.github.io/goal-rush-stadium/) ｜ [GitHubリポジトリを見る](https://github.com/yuito-code/goal-rush-stadium)
+
+**ピリッと！めんたいスティック**：お菓子を題材にしたキャッチゲーム
+
+[🔗 デモを見る](https://yuito-code.github.io/mentai-stick/) ｜ [GitHubリポジトリを見る](https://github.com/yuito-code/mentai-stick)
+
+<br />
 
 ## 📚 学習中
 
