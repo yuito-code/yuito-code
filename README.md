@@ -24,6 +24,7 @@ Web開発を中心に学習・実践しています。
 - 🚀 フロントエンド・AIを活用したサービスに関心
 - 🧪 テスト・品質管理を意識した開発
 - 🌱 継続的な学習と技術の向上
+
 ## 🛠 技術スタック
 
 ### Frontend
@@ -33,12 +34,12 @@ Web開発を中心に学習・実践しています。
 
 ### Backend & Database
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,supabase,mysql,postgresql" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,supabase,mysql,postgresql" />
 </p>
 
 ### Tools & Services
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,postman,notion,wordpress,figma,jest" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,postman,notion,wordpress,figma,vitest" />
   <img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude" />
   <img src="https://cdn.simpleicons.org/githubcopilot/000000" width="48" height="48" />
   <img src="./image.png" width="48" height="48" />
@@ -47,33 +48,64 @@ Web開発を中心に学習・実践しています。
 
 ## 🚀 制作物・プロジェクト
 
-### 🥬 FridgeNote (現在開発中です!)
-AIを活用した食材管理・レシピ提案Webサービス。
-
-- 食材の在庫・賞味期限管理
-- AIによるレシピ提案
-- React / TypeScriptを使用した開発
-
 ### 👤 User Management App
-ユーザー情報を管理するWebアプリケーション。
+ユーザー情報の一覧・検索・登録・編集・削除ができる管理画面。
 
-- ユーザー情報の取得・登録・更新・削除
-- API連携とデータ管理
-- React / TypeScriptを使用した開発
+- API通信・状態管理・画面の処理を分けた構成（サービス層 / カスタムHooks）
+- 通信エラー時の表示と、二重操作の防止
+- Vitest + React Testing Library によるテスト（4ファイル・20件）
 
-[GitHubリポジトリを見る](https://github.com/yuito-code/user-management-app)
+**使用技術：** React / TypeScript / React Router / Tailwind CSS / Vitest
+
+[🔗 デモを見る](https://user-management-app-dpvh.vercel.app) ｜ [GitHubリポジトリを見る](https://github.com/yuito-code/user-management-app)
 
 ### 🧪 Testing Practice
-Reactを使用したテスト学習プロジェクト。
+テストとCI/CDを学ぶためのReactプロジェクト。
 
-- Vitestによるユニットテスト
-- React Testing Libraryによるコンポーネントテスト
+- ユニットテスト・コンポーネントテスト（6ファイル・19件）
 - MSWによるAPIモック
-- GitHub ActionsによるCI環境の構築
+- GitHub Actionsによるテスト・ビルドの自動実行
 
-[GitHubリポジトリを見る](https://github.com/yuito-code/testing-practice)
+**使用技術：** React / TypeScript / Vitest / React Testing Library / MSW / GitHub Actions
 
-📚 学習中
+[🔗 デモを見る](https://testing-practice.vercel.app/) ｜ [GitHubリポジトリを見る](https://github.com/yuito-code/testing-practice)
+
+### 💬 Microposts
+短い文章を投稿し、ほかのユーザーをフォローできるSNS風のWebアプリ（プログラミングスクールの課題として制作）。
+
+- ユーザー登録・ログイン
+- 投稿・削除（自分の投稿だけを削除できるように確認）
+- フォロー機能とタイムライン
+
+**使用技術：** PHP / Laravel / MySQL / Docker
+
+[GitHubリポジトリを見る](https://github.com/yuito-code/microposts-2)
+
+### 🗄️ Express + PostgreSQL User API
+ユーザー情報を管理するREST API。
+
+- ユーザーの取得・登録・更新・削除（CRUD）
+- DockerによるPostgreSQLの環境構築
+- Postmanによる動作確認
+
+**使用技術：** Node.js / Express / TypeScript / PostgreSQL / Docker
+
+[GitHubリポジトリを見る](https://github.com/yuito-code/express-pg-user-api)
+
+### 🥬 FridgeNote（開発中）
+食材の在庫と賞味期限を管理するWebサービス。
+
+- **現在：** 要件・画面・API・データベースの設計、Supabaseの接続準備
+- **今後の予定：** 食材管理画面の実装、AIによるレシピ提案
+
+**使用技術：** React / TypeScript / Supabase
+
+### 🎮 その他の作品
+- [すねるToDo](https://yuito-code.github.io/suneru-todo/)：放っておくとタスクがすねて家出するToDoアプリ
+- [ゴールラッシュ・スタジアム](https://yuito-code.github.io/goal-rush-stadium/)：ブラウザで遊べる5人制サッカーゲーム
+- [ピリッと！めんたいスティック](https://yuito-code.github.io/mentai-stick/)：お菓子を題材にしたキャッチゲーム
+
+## 📚 学習中
 
 - React / TypeScript
 - PHP / Laravel
