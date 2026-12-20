@@ -25,6 +25,10 @@ Web開発を中心に学習・実践しています。
 - 🧪 テスト・品質管理を意識した開発
 - 🌱 継続的な学習と技術の向上
 
+経歴・スキル・制作物は、ポートフォリオサイトにまとめています。
+
+[🌐 ポートフォリオサイトを見る](https://yuito-code.github.io/portfolio-site/) ｜ [GitHubリポジトリを見る](https://github.com/yuito-code/portfolio-site)
+
 ## 🛠 技術スタック
 
 ### Frontend
