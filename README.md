@@ -38,7 +38,7 @@ Web開発を中心に学習・実践しています。
 
 ### Backend & Database
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,supabase,mysql,postgresql" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,cs,nodejs,express,supabase,mysql,postgresql" />
 </p>
 
 ### Tools & Services
